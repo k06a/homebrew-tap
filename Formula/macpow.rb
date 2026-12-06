@@ -20,6 +20,6 @@ class Macpow < Formula
   end
 
   test do
-    assert_match "macpow", shell_output("#{bin}/macpow --help")
+    assert_match version.to_s, shell_output("#{bin}/macpow --version")
   end
 end
