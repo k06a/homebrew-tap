@@ -6,9 +6,9 @@ class Macpow < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/k06a/homebrew-tap/releases/download/macpow-0.2.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "483d5ea2b892482b8d9dce9a27f2a5804028584227a3fa95c634717c3909cb79"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "3b74a6b3fcb9c7f03bdacc56dd8e1d99de8723d626a0ae6f661e11ea19a8bdcb"
+    root_url "https://github.com/k06a/homebrew-tap/releases/download/macpow-0.3.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "e4b9aac93854600671a436349c6b37a2ed0effa5c07851f81dafc63de234e9cf"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "5e9b61860f210b2e0e31896c241bf446d9854ea15057d3a3a6a56ce6047b2532"
   end
 
   depends_on "rust" => :build
